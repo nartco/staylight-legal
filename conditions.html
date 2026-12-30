@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conditions d’utilisation · Staylight</title>
+<style>
+@font-face{font-family:"Bricolage Grotesque";font-weight:600;font-display:swap;src:url("fonts/bricolage-600.ttf") format("truetype")}
+@font-face{font-family:"Hanken Grotesk";font-weight:400;font-display:swap;src:url("fonts/hanken-400.ttf") format("truetype")}
+@font-face{font-family:"Hanken Grotesk";font-weight:600;font-display:swap;src:url("fonts/hanken-600.ttf") format("truetype")}
+:root{--bg:#EDF0EA;--text:#17211D;--muted:#55605A;--line:rgba(21,23,26,.10);--glass:rgba(255,255,255,.62);--border:rgba(255,255,255,.9);--accent:#F47A2C;--deep:#17443A;--halo1:#FFC48A;--halo2:#C5D5C8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#05171A;--text:#EEF3EC;--muted:#A9B7B0;--line:rgba(255,255,255,.08);--glass:rgba(255,255,255,.05);--border:rgba(255,255,255,.13);--accent:#FFD79A;--deep:#CFE6D6;--halo1:#2C4A46;--halo2:#0F2528;color-scheme:dark}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--text);font:16px/1.6 "Hanken Grotesk",-apple-system,system-ui,sans-serif;min-height:100vh}
+.halo{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}.halo i{position:absolute;border-radius:50%;filter:blur(70px)}
+.halo i:first-child{width:360px;height:360px;left:-120px;top:-40px;background:var(--halo1);opacity:.7}.halo i:last-child{width:320px;height:320px;right:-120px;top:420px;background:var(--halo2);opacity:.6}
+main{position:relative;z-index:1;max-width:720px;margin:0 auto;padding:40px 20px 64px}
+nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:28px}
+.brand{font:600 16px/1 "Hanken Grotesk",system-ui,sans-serif;color:var(--muted);text-decoration:none}
+nav .links{display:flex;gap:16px;font-size:14px}nav a{color:var(--muted)}nav a[aria-current]{color:var(--text);font-weight:600;text-decoration:none}
+h1{font:400 clamp(40px,9vw,58px)/1.02 "Bricolage Grotesque",system-ui,sans-serif;margin:0 0 8px;letter-spacing:-.01em;text-wrap:balance}
+.updated{color:var(--muted);font-size:13px;margin:0 0 28px}
+section{background:var(--glass);border:1px solid var(--border);border-radius:24px;padding:20px 22px;margin:0 0 14px;backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px)}
+h2{font-size:18px;margin:0 0 8px;font-weight:600}section p{margin:0 0 8px;max-width:64ch}section p:last-child{margin:0}
+a{color:var(--deep)}
+.cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:24px}
+.card{display:block;text-decoration:none;color:inherit;background:var(--glass);border:1px solid var(--border);border-radius:24px;padding:22px}
+.card strong{display:block;font:400 28px/1.1 "Bricolage Grotesque",system-ui,sans-serif;margin-bottom:6px}.card span{color:var(--muted);font-size:14px}
+.card:hover{border-color:var(--accent)}
+footer{color:var(--muted);font-size:13px;margin-top:32px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent);margin-right:8px;vertical-align:middle}
+</style>
+</head>
+<body><div class="halo" aria-hidden="true"><i></i><i></i></div>
+<main>
+<nav><a class="brand" href="index.html"><span class="dot"></span>Staylight</a><div class="links"><a href="confidentialite.html">Confidentialité</a><a href="conditions.html" aria-current="page">Conditions</a><a href="mentions-legales.html">Mentions légales</a><a href="en/privacy.html">English</a></div></nav>
+<h1>Conditions d’utilisation</h1><p class="updated">Version du 30 décembre 2026</p>
+<section><h2>L’app</h2><p>Staylight compte les nuits et les jours passés dans chaque pays et estime le dernier jour de départ selon une limite choisie.</p><p>C’est une estimation, établie à partir de ce qui est noté dans l’app. Ce n’est ni un conseil fiscal, ni un conseil juridique, ni une preuve opposable à une administration. Pour une décision importante, consulter un professionnel ou l’administration concernée.</p></section>
+<section><h2>Les règles</h2><p>Trois règles officielles sont proposées, avec leur source et la date de leur vérification : Royaume-Uni, espace Schengen, États-Unis. Une règle peut changer après cette date, et des exceptions peuvent s’appliquer.</p><p>Une limite personnelle est un nombre choisi librement. L’app ne la compare à aucune loi.</p></section>
+<section><h2>Ce que l’app ne peut pas savoir</h2><p>Un iPhone éteint, une autorisation retirée ou un séjour oublié changent le compte. Les nuits incertaines sont signalées et comptent dans la limite jusqu’à leur vérification.</p></section>
+<section><h2>Abonnement</h2><p>La version complète est un abonnement d’un an, renouvelé automatiquement. Le prix, la durée et l’essai gratuit éventuel sont affichés avant l’abonnement, dans la devise de l’App Store. Le montant est débité sur le compte Apple.</p><p>Si un essai gratuit est proposé, le premier paiement a lieu à sa fin. Un essai ou une année s’arrête au moins 24 heures avant sa fin, dans les réglages du compte Apple ou depuis l’app (Réglages, « Gérer ou arrêter ») ; sinon, la période suivante est débitée.</p><p>Après l’arrêt, la version complète reste ouverte jusqu’à la fin de la période commencée. Rien de noté n’est ensuite verrouillé ni effacé : nuits, voyages, réponses et export restent disponibles, et la première limite garde sa date.</p><p>L’abonnement vaut aussi sur les autres iPhone reliés au même compte Apple. Les remboursements sont gérés par Apple (reportaproblem.apple.com). La garantie légale de conformité des services numériques s’applique.</p></section>
+<section><h2>Responsabilité</h2><p>L’app est fournie telle quelle. Rien ici ne limite les droits accordés par la loi aux consommateurs.</p></section>
+<section><h2>Droit applicable</h2><p>Ces conditions sont soumises au droit français. Une personne qui vit dans un autre pays garde la protection de la loi de son pays, et peut saisir le tribunal de son domicile.</p></section>
+<section><h2>Contact</h2><p>E-mail : sebastien.thuillier@icloud.com</p></section>
+<footer>Les données restent sur l’iPhone. Pas de compte.</footer>
+</main></body></html>
